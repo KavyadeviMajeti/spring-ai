@@ -16,5 +16,6 @@ Here are the points based exactly on what you described:
 14. Received the Grok response through the REST API.
 
 
-documentation link:
-tutorial:
+documentation link:https://spring.io/blog/2024/07/31/spring-ai-with-groq-a-blazingly-fast-ai-inference-engine
+
+tutorial:https://www.youtube.com/watch?v=acX2jWAFHTU&t=492s
