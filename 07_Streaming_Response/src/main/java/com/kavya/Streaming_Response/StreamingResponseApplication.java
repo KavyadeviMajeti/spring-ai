@@ -1,13 +1,13 @@
-package com.kavya.Advisors;
+package com.kavya.Streaming_Response;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class AdvisorsApplication {
+public class StreamingResponseApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(AdvisorsApplication.class, args);
+		SpringApplication.run(StreamingResponseApplication.class, args);
 	}
 
 }

@@ -1,10 +1,10 @@
-package com.kavya.Advisors;
+package com.kavya.Streaming_Response;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class AdvisorsApplicationTests {
+class StreamingResponseApplicationTests {
 
 	@Test
 	void contextLoads() {
