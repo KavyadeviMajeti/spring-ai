@@ -1,0 +1,13 @@
+
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "/home/rgukt/.nvm/versions/node/v24.18.0/bin/npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/rgukt/Documents/mcp-files"
+      ]
+    }
+  }
+}
